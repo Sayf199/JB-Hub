@@ -5,6 +5,7 @@
 ==============================================================
 
   [H] = requires Matcha Hybrid Mode
+  [P] = requires Matcha Hybrid Mode (Pro only)
 
 
 --------------------------------------------------------------
@@ -87,10 +88,21 @@
 
 
 --------------------------------------------------------------
-  KILLAURA
+  AURA
 --------------------------------------------------------------
-  PlasmaPistol Killaura [H]  Auto-shoots nearby targets
-                             (selectable target team)
+  Killaura [P] ............. Auto-shoots nearby targets with any
+                             weapon: Pistol, Revolver, Flintlock,
+                             Shotgun, Uzi, Rifle, AK47, Sniper,
+                             Plasma Pistol, Plasma Shotgun and
+                             Rocket Launcher
+  Target Team .............. Police, Prisoner, Criminal, NPC Guards,
+                             Mansion Boss, Enemies or Enemies + NPCs
+                             (Enemies = the team opposite to yours)
+  Range .................... Up to 3072 studs
+
+  Tires Pop Aura [P] ....... Pops the tires of nearby vehicles
+                             (Pistol, Revolver, Flintlock, Shotgun,
+                             Sniper, Rocket Launcher, up to 725 studs)
 
 
 --------------------------------------------------------------
@@ -135,18 +147,35 @@
   VEHICLE
 --------------------------------------------------------------
   Vehicle Fly .............. Fly with any vehicle (adjustable speed)
-  Engine Boost ............. Increases vehicle speed
+  Engine Boost ............. Increases vehicle speed, applies instantly
   Instant Brake ............ Stops your vehicle instantly
   Anti Tires Pop ........... Spikes can no longer pop your tires
   Anti Flip ................ Keeps your vehicle upright
-  Infinity Nitro ........... Unlimited nitro
+  Infinity Nitro ........... Unlimited nitro (2 methods: Classic
+                             or World Spoof)
 
 
 --------------------------------------------------------------
-  POLICE
+  POLICE  [P]
 --------------------------------------------------------------
-  Instant Auto Cuff ........ Arrests nearby criminals instantly
-  Auto Taser ............... Tases criminals in range automatically
+  All three use a special remote method: actions are sent
+  straight to the server (no mouse, camera or key presses)
+
+  Auto Eject ............... Pulls criminals out of their vehicles
+                             when you get close (drivers and
+                             passengers, adjustable radius)
+  Auto Taser ............... Tases criminals without moving your
+                             mouse or camera, taser out only when
+                             ready (50 studs by default, max 58)
+  Instant Auto Cuff ........ Arrests criminals the moment you reach
+                             them, no E key, works with Roblox in
+                             the background, zone aware
+
+  Turn all three on and they work as one system:
+  tase then cuff, eject then cuff, eject while arresting
+
+  !!! First activation may freeze the game for ~10s,
+      wait for the "Remote keys ready" notification
 
 
 --------------------------------------------------------------
@@ -206,7 +235,9 @@
   JB Hub User Notification . Tells you when other JB Hub users are
                              in your server (anonymous, with count)
   Crash Log ................ Saves the last events to
-                             workspace/JB Hub/crash.log, send it to
-                             us if your game crashes
+                             workspace/JB Hub/crash.log ([CRASH] on
+                             a real freeze, [STOPPED] for other
+                             unexpected stops), send it to us if
+                             your game crashes
 
 ==============================================================
