@@ -20,6 +20,7 @@
   Anti Taser Ragdoll ....... Get back up instantly when tased
   Unlock Weapons Slots ..... Switch weapons while holding a bag
   Infinity Jetpack ......... Unlimited jetpack fuel
+  No Sit ................... Seats can no longer sit you down
   Force Reset Bind ......... Respawns your character on a key
                              (R by default, hold mode, rebindable)
   Force Reset .............. Instantly respawns your character
@@ -32,14 +33,20 @@
   Keycard ESP .............. Shows keycards on the map
   Crimekey ESP ............. Shows crime keys on the map
   Cash Dropped ESP ......... Shows dropped cash and its amount
+
+  BOUNTY ESP page (next to ESP)
   Bounty ESP ............... Shows players with a bounty
-                             (custom color and minimum bounty)
+                             (game color or custom color)
+  Show Distance ............ Adds the distance under the player
+  Min Bounty ............... Hides the small bounties
+  Max Distance ............. Hides players that are too far
+  Font Size ................ Size of the text (8 to 20)
 
 
 --------------------------------------------------------------
-  CASINO  /  TOMB  /  POWER PLANT
+  CASINO  /  TOMB  /  POWER PLANT  /  DEALERSHIP
 --------------------------------------------------------------
-  Get Casino Code [H] ...... Reads the vault code
+  Get Casino Code .......... Reads the vault code
   Open Casino Door [H] ..... Opens the casino door
   Auto Glass [H] ........... Breaks the glass automatically
   Auto Vault [H] ........... Opens the vault automatically
@@ -59,6 +66,15 @@
   No Barbed Wire Damage .... Barbed wire no longer hurts you
   No Piston Damage ......... Pistons no longer hurt you
 
+  Auto-Solve Gauges ........ Solves the 4 vault gauges (Key Press, or
+                             Remotes with Hybrid Mode)
+  No Police Barricades ..... Removes the Dealership police barricades
+  Auto Open Drawers [H] .... Opens the drawers near you
+  Auto Grab [H] ............ Picks up the keys and loot near you
+  Instant Open Doors [H] ... Opens the doors near you instantly
+  Dealership ESP ........... Car Keys, Drawer Loot or Both (the keys
+                             turn red once they are found)
+
 
 --------------------------------------------------------------
   MODIFIERS
@@ -66,7 +82,9 @@
   Sword No Cooldown ........ Swing the sword without delay
   Sword Always Lunge ....... Every swing is a lunge
   Punch No Cooldown ........ Punch without delay
-  Instant Interaction ...... Doors, buttons and more open instantly
+  Instant Interaction ...... Almost every hold E interaction is
+                             instant (not Arrest, Airdrop, Hijack
+                             and Rob)
   Instant Plasma Pistol .... Empties the whole magazine at once
   Rocket Instant Lock ...... Rocket Launcher locks on instantly
   No Recoil ................ Removes weapon recoil
@@ -108,9 +126,11 @@
 --------------------------------------------------------------
   HITBOX EXPANDER
 --------------------------------------------------------------
-  Hitbox Expander .......... Giant visible hitboxes on every guard,
-                             Mansion boss included
-  Hitbox X / Y / Z ......... Size of the hitbox on each axis
+  NPC's Hitbox Expander .... Bigger hitboxes on every guard, Mansion
+                             boss included
+  Type ..................... New: enlarges the real head (headshots)
+                             Old: classic red cube on the body
+  Hitbox X / Y / Z ......... Size of the hitbox on each axis (2 to 30)
 
 
 --------------------------------------------------------------
@@ -122,17 +142,6 @@
   Make Guards Attack CEO ... Guards fight the Mansion boss, every
                              wave, with the number you control
   Range .................... Distance used by the NPC features
-
-  GUARD CONTROL page (next to NPC)
-  Bodyguard mode ........... Guards controlled by your game client
-                             protect you instead of attacking you
-  Follow Me ................ Your guards follow you around
-  Protect Radius ........... They attack players who come close
-  Target Team .............. Who they attack: All, Police,
-                             Criminal or None
-  Spread Targets ........... Guards split up between targets
-  Shoot Distance ........... How far your guards shoot
-  Trigger Freq ............. How fast your guards shoot
 
 
 --------------------------------------------------------------
@@ -186,15 +195,15 @@
   Texture .................. Exclusive body textures
   Horn ..................... Exclusive horn sounds
   Rim ...................... Exclusive rims
-  Spoiler .................. Exclusive spoilers 
+  Spoiler .................. Exclusive spoilers
   Tire Style ............... Exclusive tire models
   Tire Sticker ............. Exclusive tire stickers
-  Plate .................... Puts "JB HUB" on your license plate
+  Plate .................... Puts your own text on your license plate
   Apply Selected ........... Applies your selection once
   Apply Cosmetics Bind ..... Applies your selection on a key
   Loop Cosmetics ........... Re-applies it every time you get in
 
- !!! ServerSide Cosmetics 
+  !!! ServerSide Cosmetics
 
 
 --------------------------------------------------------------
@@ -202,11 +211,11 @@
 --------------------------------------------------------------
   Sky Color ................ Changes the sky color
   Water Customizer ......... Changes water color and sea state
-  Time Changer ............. Pick a preset or set any hour, day
-                             or night: the moon, lighting and sky
-                             tint follow the time (Sky Mood included)
+  Time Changer ............. Pick a preset or set any hour: the sun,
+                             moon, light and shadows follow the time
   Fast Cycle ............... Speeds up the day/night cycle
-  Matrix Mode .............. Turns the whole map into the Matrix
+  Fullbright ............... Lights up the whole map, even at night
+  No Fog ................... Removes the fog and the haze
 
 
 --------------------------------------------------------------
@@ -235,7 +244,7 @@
   JB Hub User Notification . Tells you when other JB Hub users are
                              in your server (anonymous, with count)
   Crash Log ................ Saves the last events to
-                             workspace/JB Hub/crash.log ([CRASH] on
+                             workspace/JB Hub/logs/crash.txt ([CRASH] on
                              a real freeze, [STOPPED] for other
                              unexpected stops), send it to us if
                              your game crashes
